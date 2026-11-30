@@ -1,1 +1,1 @@
-# TLR-Map-Atlas
+# TLR-Compendium
